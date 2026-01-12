@@ -1,0 +1,13 @@
+[project]
+name = "emuspark"
+version = "0.1.0"
+description = "Emulated Spark RDD API with a tiny scheduler and web UI"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Aman" }]
+
+[tool.setuptools]
+packages = ["emuspark"]
+
+[tool.pytest.ini_options]
+addopts = "-q"

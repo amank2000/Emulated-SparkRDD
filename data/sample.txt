@@ -1,0 +1,3 @@
+spark spark rdd api
+this emulates spark rdd api
+spark rdd with map and reduce
