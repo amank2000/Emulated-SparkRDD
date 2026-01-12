@@ -1,6 +1,6 @@
 # Emulated Spark RDD
 
-A resume-ready Python project that emulates a subset of Apache Spark's RDD API. It includes a minimal SparkContext-like driver, RDD lineage tracking, a tiny scheduler that dispatches tasks to worker processes, and a web UI for job monitoring.
+This project emulates a subset of Apache Spark's RDD API. It includes a minimal SparkContext-like driver, RDD lineage tracking, a tiny scheduler that dispatches tasks to worker processes, and a web UI for job monitoring.
 
 ## Features
 - SparkContext-like `SC` with `parallelize` and `textFile`
